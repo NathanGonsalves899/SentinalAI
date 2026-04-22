@@ -1,4 +1,4 @@
-# Cloud AI Threat Detection
+# SentinalAI
 
 A full-stack network intrusion detection system that uses machine learning to classify and risk-score network traffic in real time. The backend combines an **Isolation Forest** (unsupervised anomaly detection) with a **Random Forest** classifier (supervised attack labeling), produces a composite risk score per flow, generates model-faithful SHAP explanations, and persists every inference to AWS S3 and DynamoDB. The React frontend provides a live security operations dashboard with charts, event logs, and CSV batch analysis.
 
